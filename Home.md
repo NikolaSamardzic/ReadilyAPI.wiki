@@ -17,6 +17,8 @@ This project is built using modern web technologies to provide a robust, scalabl
 
 - **ASP.NET Core**
 - **Entity Framework Core**
+- **Clean Architecture:** Ensures the system is designed in a modular and maintainable way, keeping core logic independent of external dependencies like the database, allowing for easier testing and adaptability.
+- **CQRS (Command Query Responsibility Segregation):** Implemented to separate read (query) and write (command) operations, improving scalability and maintainability by handling them through different models.
 
 #### Key Packages Used:
 
