@@ -1,3 +1,5 @@
+> **Installation Instructions**: For detailed installation instructions, please refer to the [README](https://github.com/NikolaSamardzic/ReadilyAPI) file.
+
 ### Project Overview
 
 This project provides a comprehensive API for an online bookstore platform, allowing writers to publish their books and customers to easily browse, search, and purchase them. The API is designed to be efficient, scalable, and secure, facilitating the following key operations:
