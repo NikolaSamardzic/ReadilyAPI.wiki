@@ -30,6 +30,7 @@ This project is built using modern web technologies to provide a robust, scalabl
 - **SixLabors.ImageSharp**: Enables efficient image processing, allowing the system to handle book cover uploads and manipulations.
 - **JwtBearer**: Supports JWT-based authentication for secure access to the API, ensuring that only authenticated users can access protected resources.
 - **Swashbuckle**: Powers the API's Swagger documentation, automatically generating interactive API documentation to help users and developers explore available endpoints.
+- **AutoMapper**: Facilitates smooth mapping between different object models, enhancing productivity by reducing manual mapping code.
 #### Security Highlights
 
 The API implements several robust security features to ensure data protection and controlled access:
